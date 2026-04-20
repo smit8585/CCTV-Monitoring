@@ -1,0 +1,10 @@
+﻿venv/
+output/
+output_demo/
+__pycache__/
+*.pyc
+.env
+test.mp4
+test_raw.mp4
+*.db
+.DS_Store
